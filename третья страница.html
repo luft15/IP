@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <title>Сalendar</title>
+        <link rel="stylesheet" href="./стили третья.css">
+    </head>
+    <body>
+        <header class="header">
+            <div class="nav">
+                <div class="container-wide">
+                    <div class="row space-beetween">
+                        <div class="logo">BOOKSclub</div>
+                        <div class="nav-menu">
+                            <ul>
+                                <li><a href="file:///C:/Users/luft2/OneDrive/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%20%D0%B2%D0%B5%D0%B1/%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20html.html#">Главная</a></li>
+                                <li><a href="file:///C:/Users/luft2/OneDrive/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%20%D0%B2%D0%B5%D0%B1/%D0%B2%D1%82%D0%BE%D1%80%D0%B0%D1%8F%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0.html">Информация</a></li>
+                                <li><a href="file:///C:/Users/luft2/OneDrive/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B/%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%20%D0%B2%D0%B5%D0%B1/%D1%82%D1%80%D0%B5%D1%82%D1%8C%D1%8F%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0.html">Расписание</a></li>
+                            </ul>  
+                        </div>
+                        <a href="#" class="login">Кабинет</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="article-img">
+                <img src="./картинки/Frame 14428.jpg" alt="Календарь Март">
+                <div class="booking-sidebar">
+            <div class="form-wrapper">
+                <h2 class="form-title"> Записаться на встречу</h2>
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder=" Имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder=" +7 (999) 123-45-67" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder=" Email" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <select id="date" required>
+                                <option value=""> Дата</option>
+                                <option value="2026-03-06">6 марта, Пт</option>
+                                <option value="2026-03-20">20 марта, Ср</option>
+                                <option value="2026-03-31">31 марта, Пт</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <select id="time" required>
+                                <option value=""> Время</option>
+                                <option value="18:00">18:00</option>
+                                <option value="19:00">19:00</option>
+                                <option value="20:00">20:00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="comment" placeholder=" Комментарий " maxlength="200"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        Записаться на встречу
+                    </button>
+                </form>
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <div class="success-icon">✅</div>
+                    <p>Запись создана!</p>
+                    <p>Подтверждение придет на email</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('bookingForm');
+    const successMessage = document.getElementById('successMessage');
+    
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        form.style.display = 'none';
+        successMessage.style.display = 'flex';
+        
+        setTimeout(() => {
+            form.reset();
+            form.style.display = 'block';
+            successMessage.style.display = 'none';
+        }, 5000);
+    });
+});
+</script>
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+
+                    <div class="footer-col">
+                        <div class="footer-logo">BOOKSclub</div>
+                        <p class="footer-description">Книжный клуб для тех, кто любит читать и обсуждать. Встречи, обсуждения, новые знакомства и хорошие книги.</p>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3 class="footer-title">Навигация</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">Главная</a></li>
+                            <li><a href="#">Информация</a></li>
+                            <li><a href="#">Расписание</a></li>
+                            <li><a href="#">Личный кабинет</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3 class="footer-title">Контакты</h3>
+                        <ul class="footer-contacts">
+                            <li> club@booksclub.ru</li>
+                            <li> +7 (999) 123-45-67</li>
+                            <li> ул. Книжная, д. 10</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h3 class="footer-title">Мы в соцсетях</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Telegram</a>
+                            <a href="#" class="social-link">VK</a>
+                            <a href="#" class="social-link">YouTube</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 BOOKSclub. Все права защищены.</p>
+                </div>
+            </div>
+        </footer>
+    </body>

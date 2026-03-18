@@ -1,0 +1,290 @@
+body{
+    margin: 0;
+    background-image: url(./картинки/обложка.jpg);
+    background-size: cover;
+    color: white;
+
+}
+/*BASE*/
+
+.container-wide{
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.row{
+    display: flex;
+}
+
+.space-beetween{
+    justify-content: space-between;
+}
+
+/*HADER*/
+
+.header{
+    padding-top: 64px;
+}
+
+.nav{
+    margin-bottom: 198px; 
+}
+
+.logo{
+    font-weight: 400;
+    font-size: 24px;
+
+}
+
+.nav-menu ul{
+    display: flex;
+    margin: 0;
+    list-style-type: none;
+    padding: 0;
+}
+
+.nav-menu li + li{
+    margin-left: 40px;
+}
+
+.nav-menu a{
+    color: white;
+    text-decoration: none;
+}
+
+.nav-menu a:hover {
+    color: palevioletred;
+    transition: color 0.2 ease-in;
+}
+
+.login{
+    font-size: 17px;
+    font-weight: 400;
+    color: white;
+    text-decoration: none;
+}
+
+.login:hover{
+    color: palevioletred;
+    transition: color 0.2 ease-in;
+}
+
+/*HERO-TITLE*/
+
+.hero-title{
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1300px;
+    padding-left: 15px;
+    padding-right: 15px;
+    transition: transform 0.7s cubic-bezier(0.075, 0.82, 0.165, 1);
+} 
+
+.hero-title:hover{
+    transform: translateY(-5%);
+}
+
+
+.high-text{
+    font-weight: 800;
+    font-size: 96px;
+    color: palevioletred;
+}
+
+.smal-text{
+    margin-top:-60px;
+    font-size: 36px;
+}
+
+/*FOOTER*/
+
+.footer {
+    background-color:#301507;  
+    color: #fff;
+    padding: 50px 0 20px;
+    margin-top: 500px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.footer-col {
+    flex: 1 1 200px;  
+    min-width: 180px;
+}
+
+.footer-logo {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: palevioletred;  
+}
+
+.footer-description {
+    font-size: 14px;
+    line-height: 1.6;
+    opacity: 0.8;
+    margin: 0;
+}
+
+.footer-title {
+    font-size: 18px;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+    background-color:palevioletred;
+}
+
+.footer-links,
+.footer-contacts {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li,
+.footer-contacts li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s, padding-left 0.3s;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: palevioletred;
+    padding-left: 5px;
+}
+
+.footer-contacts li {
+    opacity: 0.8;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.social-link {
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.8;
+    transition: opacity 0.3s, transform 0.3s;
+    display: inline-block;
+}
+
+.social-link:hover {
+    opacity: 1;
+    transform: translateX(5px);
+    color: palevioletred;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.6;
+}
+
+/*BUTTON DAY/NIGHT*/
+
+body.dark-theme {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+}
+
+
+body.dark-theme .header,
+body.dark-theme .footer {
+    background-color: #2d2d2d !important;
+}
+
+
+body.dark-theme a,
+body.dark-theme .logo,
+body.dark-theme .login,
+body.dark-theme .footer-logo {
+    color: #f0f0f0 !important;
+}
+
+
+body.dark-theme a:hover,
+body.dark-theme .nav-menu li a:hover,
+body.dark-theme .footer-links a:hover,
+body.dark-theme .social-link:hover {
+    color: #4dabf7 !important;
+}
+
+
+body.dark-theme .footer-title,
+body.dark-theme .footer-description {
+    color: #e0e0e0 !important;
+}
+
+
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    background: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+    z-index: 1000;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.theme-toggle:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+body.dark-theme .theme-toggle {
+    background: #333333 !important;
+    color: #ffffff !important;
+    border-color: #555555 !important;
+}
+
+body.dark-theme .theme-toggle:hover {
+    background: #444444 !important;
+}
+
+
+body, .header, .footer, a, .theme-toggle {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
